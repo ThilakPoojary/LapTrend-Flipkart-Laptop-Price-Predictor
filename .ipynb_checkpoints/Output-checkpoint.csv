@@ -1,0 +1,194 @@
+,Unnamed: 0,Product_name,RAM,ROM,Display in cm,Price
+0,510,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,37639.957
+1,170,Acer Aspire 3 Intel Celeron Dual Core,8,512,29.46,19109.135
+2,95,HP Victus AMD Ryzen 7 Hexa Core 7445HS,16,512,39.62,55098.38
+3,128,"ASUS Vivobook S14 (2025) with Office 2024 + M365 Basic*, Backlit Keyboard, Intel Core i5 13th Gen 1342...",16,256,35.56,53559.156
+4,647,Acer Aspire 7 Intel Core 5 210H,16,256,39.62,62227.88
+5,733,"ASUS Vivobook 16 (2025) with Office 2024 + M365 Basic, AI PC Intel Core Ultra 5",16,512,40.64,76355.36
+6,106,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,36801.227
+7,738,Samsung Galaxy Book 2 Intel Core i5 12th Gen 1235U,8,512,39.62,37670.508
+8,251,Acer Aspire 15 AMD Ryzen 5 Hexa Core 7430U,16,512,39.62,34321.57
+9,160,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,512,39.62,55098.38
+10,308,Acer NITRO LITE 16 Intel Core i7 13th Gen 13620H,16,512,40.64,67532.95
+11,502,HP Intel Core i5 13th Gen 1334U,16,512,39.62,55937.11
+12,138,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,59986.465
+13,831,HP Victus Intel Core i5 13th Gen 13420H,16,512,39.62,69530.19
+14,769,Lenovo V14 Intel Core i3 11th Gen,8,512,35.56,35700.848
+15,923,ASUS Vivobook 14 (2025) with Office 2024 + M365 Basic* Intel Core i3 13th Gen 1315U,8,512,35.56,36996.57
+16,392,Lenovo IdeaPad Slim 3 Intel Core i5 12th Gen 1235U,16,512,39.62,55937.11
+17,47,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,1,39.62,42719.26
+18,763,DELL Inspiron 3520 Intel Core i3 12th Gen 1215U,8,512,39.62,37670.508
+19,471,Lenovo Yoga Slim 7 WUXGA OLED AI PC Intel Core Ultra 7 155H,32,512,35.56,152868.55
+20,191,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,256,39.62,42892.992
+21,600,Acer Aspire 3 Intel Celeron Dual Core,8,1,29.46,21376.865
+22,62,"Acer Aspire 14 with Backlit Keyboard, Intel Core i5 13th Gen 13500H",16,512,35.56,46612.832
+23,771,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,62175.09
+24,818,DELL Vostro Intel Core i3 11th Gen 1115G4,4,512,35.56,23677.166
+25,476,Lenovo V 15 (2025) Intel Core i5 12th Gen 1235U,8,256,39.62,37670.508
+26,330,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,512,39.62,55937.11
+27,397,"Acer Aspire 14 with Backlit Keyboard, Intel Core i5 13th Gen 13500H",16,512,35.56,47451.562
+28,698,Lenovo V15 Celeron Intel Celeron Dual Core N4500,8,512,39.62,37670.508
+29,134,"Acer Swift Neo with Backlit Keyboard, Intel Core Ultra 7 155U",16,512,35.56,53559.156
+30,492,ZEBRONICS Pro Series Z Intel Core i7 12th Gen 1255U,16,512,39.62,55937.11
+31,804,Lenovo V 14 (2025) Intel Core i5 12th Gen 1235U,16,512,35.56,56551.18
+32,345,HP Victus AI Powered AMD Ryzen 7 Octa Core 7840HS,16,512,40.89,75976.086
+33,460,HP Pavilion AI PC Intel Core Ultra 5 125U,16,1,40.64,88510.21
+34,766,MOTOROLA Motobook 60 Full Metal OLED (i5 14th Gen) Intel Core 5 (Series 2) 210H,16,1,35.56,56551.18
+35,776,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,16,512,39.62,56993.94
+36,269,Lenovo LOQ Intel Core i5 13th Gen 13450HX,16,512,39.62,55122.348
+37,681,Acer Aspire 15 AMD Ryzen 5 Hexa Core 7430U,16,512,39.62,35183.695
+38,276,Samsung Galaxy Book4 Metal Intel Core i3 13th Gen 1315U,8,1,39.62,36256.67
+39,58,Acer Aspire AMD Ryzen 5 Hexa Core 7430U,16,512,39.62,55098.38
+40,772,ASUS Chromebook Intel Celeron Dual Core N4500,8,512,39.62,36701.574
+41,466,ASUS Vivobook 15 Intel Core i3 13th Gen 1315U,8,512,39.62,37670.508
+42,725,HP Pavilion 14 X360 Intel Core i5 13th Gen 1335U,16,512,35.56,59444.617
+43,295,ASUS Vivobook 16X (2025) with Office 2024 + M365 Basic* Intel Core i5 13th Gen 13420H,16,512,40.64,67532.95
+44,201,Acer Aspire 15 AMD Ryzen 5 Hexa Core 7430U,16,512,39.62,34321.57
+45,413,HP (2024) Laptop with Backlit Keyboard Intel Core i5 12th Gen 1235U,8,512,39.62,37670.508
+46,903,Acer Swift Lite (2025) OLED WUXGA Intel Core Ultra 5 115U,16,512,35.56,58781.215
+47,98,Lenovo IdeaPad 1 AMD Ryzen 7 Octa Core 5700U,16,512,39.62,55098.38
+48,546,Acer Nitro V 15 Intel Core i5 13th Gen 13420H,16,512,39.62,73042.42
+49,566,Samsung Galaxy Book4 Metal Intel Core i3 13th Gen 1315U,8,512,39.62,37670.508
+50,372,ASUS Vivobook Go 14 (2025) with Office 2024 + M365 Basic* AMD Ryzen 5 Quad Core 7520U,8,512,35.56,34338.566
+51,337,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,1,35.56,37639.957
+52,910,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,512,39.62,47475.766
+53,474,ASUS TUF Gaming A15 AMD Ryzen 7 Hexa Core 7435HS,16,1,39.62,55937.11
+54,686,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,256,35.56,38314.867
+55,768,ASUS Chromebook CX1 Intel Celeron Dual Core N4500,8,512,39.62,25883.057
+56,815,"ASUS TUF Gaming A14 (2024) - AI PC, AMD Ryzen 7 Octa Core 8845HS",16,1,35.56,58781.215
+57,343,HP Intel Core i5 12th Gen 1235U,16,512,39.62,55937.11
+58,864,HP Pavilion Intel Core i5 12th Gen 1235U,16,512,35.56,58781.215
+59,273,Lenovo IdeaPad Slim 3 Intel Core i3 12th Gen 1215U,8,512,39.62,36256.67
+60,455,MSI Katana 15 HX B14 Intel Core i5 14450HX,16,512,39.62,75824.234
+61,560,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,1,35.56,37639.957
+62,87,"Acer Aspire 14 with Backlit Keyboard, Intel Core i5 13th Gen 13500H",16,512,35.56,46612.832
+63,779,Lenovo IdeaPad Flex 5 AMD AMD Ryzen 5 Hexa Core 5500U,16,512,35.56,56551.18
+64,520,"Acer Aspire 14 with Backlit Keyboard, Intel Core i5 13th Gen 13500H",16,512,35.56,47451.562
+65,947,Acer Aspire 15 AMD Ryzen 5 Hexa Core 7430U,16,1,39.62,38209.45
+66,856,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,512,39.62,62230.293
+67,427,Acer Nitro V 15 Intel Core i5 13th Gen 13420H,16,512,39.62,72527.04
+68,252,DELL G15 Intel Core i5 13th Gen 13450HX,16,512,39.62,65324.426
+69,742,DELL Latitude 3540 Intel Core i3 12th Gen,8,1,39.62,37670.508
+70,553,Lenovo IdeaPad 3 Intel Core i3 12th Gen 1215U,8,512,39.62,37670.508
+71,379,Samsung Galaxy Book3 Pro 360 EVO AMOLED Intel Core i7 13th Gen 1360P,16,512,40.64,82749.19
+72,775,ASUS Chromebook CX15 Intel Celeron Dual Core N4500,4,512,39.62,19125.63
+73,909,Apple MacBook Air Apple M4,24,512,34.54,157779.6
+74,562,Samsung Galaxy Book5 Pro Next Gen AI PC Full Metal Chasis Intel Core Ultra 7 256V,16,512,35.56,120524.03
+75,339,DELL 15 Intel Core i5 13th Gen 1334U,16,1,39.62,55937.11
+76,860,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,512,39.62,47475.766
+77,459,Apple MacBook Air Apple M4,16,512,38.86,82312.92
+78,504,HP Victus 15 AMD Ryzen 5 Hexa Core 7535HS,8,512,39.62,37670.508
+79,642,Lenovo IdeaPad Flex 5 AMD Ryzen 7 Octa Core 5700U,16,1,35.56,56551.18
+80,812,HP OMEN AMD Ryzen AI 7 Octa Core AI 7 350,24,512,40.64,140176.11
+81,794,HP 14R (2025) Intel Core i3 13th Gen 1315U,8,1,35.56,32686.924
+82,80,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,36801.227
+83,288,MSI Katana A15 AI AMD Ryzen 7 Octa Core 8845HS,16,512,39.62,55937.11
+84,489,HP 14 Intel Core i5 10th Gen 10210U,8,1,35.56,35700.848
+85,612,MSI Katana 15 Intel Core i7 13th Gen 13620H,16,512,39.62,56452.492
+86,270,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,37639.957
+87,791,HP Victus Intel Core i5 13th Gen 13420H,16,512,39.62,64720.055
+88,214,Lenovo IdeaPad Slim 3 Intel Core i3 12th Gen 1215U,8,512,39.62,34387.67
+89,941,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,65668.945
+90,565,HP 15s AMD Athlon Dual Core 3050U,8,512,39.62,37670.508
+91,727,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,62175.09
+92,200,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,16,512,39.62,54840.65
+93,102,Apple MacBook AIR Apple M2,16,512,34.54,73555.26
+94,555,HP G10 AMD Ryzen 3 Quad Core 7320U,16,512,39.62,56452.492
+95,27,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,8,512,39.62,43900.85
+96,461,HP 245 G9 AMD Ryzen 3 Quad Core AMD Ryzen™ 3 processor 3250U,8,1,35.56,35700.848
+97,387,Samsung Galaxy Book4 Metal Intel Core i3 13th Gen 1315U,8,512,39.62,37670.508
+98,840,Samsung Galaxy Book4 Metal Intel Core i3 13th Gen 1315U,8,512,39.62,41546.37
+99,161,HP Victus Intel Core i5 13th Gen 13420H,16,512,39.62,61026.785
+100,230,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,512,39.62,55937.11
+101,240,Acer Aspire 3 Intel Celeron Dual Core,8,512,29.46,19947.863
+102,130,Acer Aspire 3 Intel Celeron Dual Core N4500,12,512,35.56,30056.15
+103,846,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,16,1,39.62,61804.117
+104,826,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,40329.477
+105,105,Lenovo IdeaPad Slim 3 Backlit Intel Core i5 12th Gen 12450H,16,512,39.62,55098.38
+106,719,DELL 14 Intel Core i5 13th Gen 1334U,16,512,35.56,56551.18
+107,857,HP Victus Intel Core i5 13th Gen 13420H,16,512,39.62,68859.9
+108,458,HP Professional 15 (2025) Intel Core i5 13th Gen 1334U,16,1,39.62,55937.11
+109,564,ASUS Vivobook Go 14 AMD Ryzen 3 Quad Core 7320U,8,512,35.56,35700.848
+110,817,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,66339.21
+111,99,Acer Nitro V 15 Intel Core i5 13th Gen 13420H,16,512,39.62,71688.305
+112,418,DELL Intel Celeron Quad Core,8,512,35.56,35700.848
+113,20,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,512,39.62,55098.38
+114,85,Acer Aspire Lite AMD Ryzen 5 Hexa Core 5625U,8,512,39.62,33548.94
+115,206,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,1,35.56,37639.957
+116,690,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,1,39.62,58090.402
+117,378,Apple Apple M4 Max,36,512,35.56,206893.48
+118,646,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,512,39.62,43585.465
+119,242,"ASUS Vivobook 15, with Backlit Keyboard, Intel Core i5 13th Gen 1334U",8,512,39.62,34387.67
+120,313,Lenovo IdeaPad Slim 5 Intel Core i5 12th Gen 12450H,16,512,35.56,54397.887
+121,241,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,8,1,39.62,44739.582
+122,14,Acer Aspire 14 Intel Core i7 13th Gen 13620H,16,512,35.56,53559.156
+123,524,"DELL Inspiron 15 with Backlit Keyboard, Intel Core i5 12th Gen 1235U",8,512,39.62,37670.508
+124,945,MSI Cyborg 15 AI PC Intel Core Ultra 7 155H,16,256,39.62,77270.29
+125,1,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,8,512,39.62,43900.85
+126,13,Acer Aspire Intel Core i5 12th Gen 12450H,16,512,39.62,55098.38
+127,52,Acer Nitro V AMD Ryzen 5 Hexa Core 6600H,16,1,40.64,68969.195
+128,391,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,60021.797
+129,747,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,62175.09
+130,121,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,36801.227
+131,35,Lenovo IdeaPad Slim 3 Next Gen AI PC WUXGA IPS Copilot + PC Qualcomm Snapdragon X,16,512,38.86,55098.38
+132,561,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,60537.18
+133,805,DELL Inspiron Intel Core i3 13th Gen 1305U,8,256,39.62,37670.508
+134,782,ASUS TUF Gaming F15 Intel Core i7 12th Gen 12700H,16,512,39.62,128266.31
+135,64,MSI Thin A15 AMD Ryzen 5 Hexa Core 7535HS,16,512,39.62,55098.38
+136,159,Lenovo LOQ AMD Ryzen 5 Quad Core 7235HS,24,512,39.62,65670.234
+137,540,Acer Aspire 15 AMD Ryzen 5 Hexa Core 7430U,16,512,39.62,34321.57
+138,166,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,512,39.62,42719.26
+139,91,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,1,39.62,55098.38
+140,674,Lenovo Intel Core i7 12th Gen 1255U,16,512,39.62,58090.402
+141,702,Samsung Galaxy Book5 Pro 360 AI PC Full Metal Chasis Intel Core Ultra 7 258V,32,256,40.64,224694.64
+142,32,"DELL 14 Next Gen AI PC Backlit Keyboard, Fingerprint reader Intel Core Ultra 5 226V",16,512,35.56,53559.156
+143,508,ZEBRONICS Thin and Light Laptop Intel Core i7 12th Gen 1255U,16,512,39.62,55937.11
+144,821,Acer Aspire 15 AMD Ryzen 5 Hexa Core 7430U,16,512,39.62,38879.734
+145,243,MOTOROLA Motobook 60 Full Metal OLED (i7 14th Gen) Intel Core 7 (Series 2) 240H,16,512,35.56,54397.887
+146,366,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,16,512,39.62,54840.65
+147,701,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,1,39.62,62175.09
+148,475,Lenovo IdeaPad 1 MSO'2024 AMD Ryzen 5 Hexa Core 5625U AMD Ryzen 5 Hexa Core 5625U,16,512,39.62,55937.11
+149,401,Acer Aspire 7 Intel Core i5 13th Gen 13420H,16,1,39.62,55937.11
+150,699,DELL Latitude 3440 (2024) Intel Core i3 12th Gen 1215U,8,512,35.56,33731.645
+151,205,Lenovo IdeaPad Slim 1 AMD Ryzen 5 Quad Core 7520U,8,512,39.62,34387.67
+152,40,"Acer Aspire 14 with Backlit Keyboard, Intel Core i5 13th Gen 13500H",16,512,35.56,46612.832
+153,661,Acer Aspire 3 Intel Celeron Dual Core,8,512,29.46,21376.865
+154,577,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,60537.18
+155,862,HP Pavilion Eyesafe Intel Core i5 12th Gen 1240P,16,512,39.62,62230.293
+156,189,Lenovo IdeaPad Slim 3 Backlit Intel Core i5 12th Gen 12450H,16,512,39.62,55560.74
+157,726,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,38314.867
+158,748,HP Pavilion Plus MSO 2024 Intel Core i5 13th Gen 1335U,16,512,35.56,56551.18
+159,848,DELL Inspiron 15 3530 Intel Core i5 13th Gen,8,512,39.62,41546.37
+160,187,Acer Nitro V 15 Intel Core i5 13th Gen 13420H,16,512,39.62,72150.67
+161,21,Acer Aspire 7 Intel Core 5 210H,16,512,39.62,59235.855
+162,406,HP Victus Intel Core i5 13th Gen 13420H,16,512,39.62,63055.457
+163,454,ASUS ROG Strix G16 (2025) with Office 2024 + M365 Basic* Intel Core i7 14th Gen 14650HX,16,512,40.64,136144.69
+164,156,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,256,35.56,36801.227
+165,875,Lenovo V 15 (2025) AMD Ryzen 5 Quad Core 7520U,16,512,39.62,62230.293
+166,683,Lenovo IdeaPad Slim 3 Intel Core i5 12th Gen 12450H,16,512,35.56,56551.18
+167,435,Lenovo IdeaPad Slim 3 Intel Core i5 12th Gen 12450H,16,512,39.62,55937.11
+168,663,HP Pavilion AI PC Intel Core Ultra 5 125U,16,512,40.64,89801.38
+169,957,DELL 15 AMD Ryzen 5 Hexa Core 7530U,16,512,39.62,47475.766
+170,491,Acer Aspire 3 Intel Celeron Dual Core N4500,12,512,35.56,29071.154
+171,729,HP 250 G9 Intel Celeron Dual Core 12th Gen 4500u,8,512,39.62,37670.508
+172,4,HP Intel Core i7 13th Gen 13620H,16,512,39.62,55098.38
+173,573,Lenovo V 14 (2025) Intel Core i3 12th Gen 1215U,8,2,35.56,35700.848
+174,654,ASUS VivoBook K15 OLED Intel Core i5 11th Gen 1135G7,16,512,39.62,58090.402
+175,217,Acer Aspire 7 Intel Core i7 13th Gen 13620H,16,512,39.62,60021.797
+176,385,Lenovo V 14 (2025) Intel Core i5 13th Gen 13420H,16,512,35.56,54397.887
+177,961,Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U,8,512,39.62,47196.402
+178,389,Lenovo IdeaPad Slim 3 Intel Core i3 13th Gen 1305U,8,512,39.62,37670.508
+179,216,Samsung Galaxy Book4 Metal Intel Core i3 13th Gen 1315U,8,1,39.62,34387.67
+180,614,HP 240R G9 (2025) Intel Core 5 14th Gen 120U,32,512,35.56,250915.47
+181,563,Lenovo IdeaPad 3 Intel Core i3 12th Gen 1215U,16,512,35.56,54913.27
+182,574,ASUS Vivobook 15 Intel Core i3 12th Gen 1215U,8,512,39.62,37670.508
+183,700,Acer Aspire 3 Intel Core i5 13th Gen 1334U,16,512,35.56,38314.867
+184,498,Acer Predator Helios 16 Intel Core i9 14th Gen 14900HX,32,512,40.64,229354.38
+185,484,Acer Aspire 5 Gaming Intel Core i5 12th Gen 1240P,16,512,39.62,55937.11
+186,838,Lenovo V SERIES Intel Core i5 12th Gen 1235U,8,512,40.64,46721.066
+187,724,Lenovo Yoga Slim 6 Intel Core i7 13th Gen 13700H,16,512,35.56,67091.68
+188,315,"ASUS Vivobook S14 OLED (2025), Copilot + PC, AI PC, Metal Body, Backlit Keyboard, Intel Core Ultra 5 2...",16,512,35.56,54397.887
+189,34,Lenovo IdeaPad Slim 5 WUXGA OLED Full Metal Body Intel Core i5 13th Gen 13420H,16,1,35.56,53559.156
+190,592,Lenovo IdeaPad Slim 5 Intel Core i7 13th Gen 13700H,16,1,40.64,89025.59
+191,71,MOTOROLA Motobook 60 Full Metal OLED (i5 14th Gen) Intel Core 5 (Series 2) 210H,16,512,35.56,53559.156
+192,871,Samsung Galaxy Book4 Metal Intel Core i3 13th Gen 1315U,8,512,39.62,40876.086
